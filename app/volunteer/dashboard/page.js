@@ -75,7 +75,7 @@ export default function VolunteerDashboardPage() {
               </div>
             </div>
 
-            <div className="grid gap-4 md:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
               <div className="glass-card-soft p-4">
                 <p className="text-xs tracking-wide text-gray-400 uppercase">Name</p>
                 <p className="mt-1 text-base font-semibold text-white">{volunteer.name}</p>

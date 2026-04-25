@@ -113,7 +113,7 @@ export default function AdminPage() {
           </div>
         ) : (
           <>
-            <div className="grid gap-4 transition-all duration-300 sm:gap-5 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 transition-all duration-300 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
               {stats.map((stat) => (
                 <DashboardStatCard
                   key={stat.title}
@@ -125,22 +125,24 @@ export default function AdminPage() {
               ))}
             </div>
 
-            <section className="glass-card mt-7 p-5 sm:mt-9 sm:p-6">
+            <section className="glass-card mt-7 p-5 sm:mt-9 sm:p-6 w-full overflow-hidden">
               <div className="mb-4 flex items-center justify-between gap-3">
                 <h2 className="text-lg font-semibold text-white sm:text-xl">Recent Requests</h2>
                 <button
                   type="button"
-                  className="btn-secondary px-3 py-1.5 text-xs"
+                  className="btn-secondary px-3 py-1.5 text-xs shrink-0"
                   onClick={() => setOverview(null)}
                 >
                   Lock Panel
                 </button>
               </div>
 
-              <div className="space-y-3">
-                {(overview.recentRequests || []).map((request) => (
-                  <RequestRow key={request._id} request={request} />
-                ))}
+              <div className="w-full space-y-3 overflow-x-auto pb-1">
+                <div className="min-w-[280px] space-y-3">
+                  {(overview.recentRequests || []).map((request) => (
+                    <RequestRow key={request._id} request={request} />
+                  ))}
+                </div>
               </div>
             </section>
           </>

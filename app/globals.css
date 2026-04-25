@@ -59,11 +59,11 @@ html {
   }
 
   .page-title {
-    @apply text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl;
+    @apply text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl lg:text-5xl;
   }
 
   .page-subtitle {
-    @apply mt-2 max-w-2xl text-sm leading-6 text-gray-300 sm:text-base;
+    @apply mt-2 max-w-2xl text-sm leading-6 text-gray-300 sm:text-base lg:text-lg;
   }
 
   .glass-card {

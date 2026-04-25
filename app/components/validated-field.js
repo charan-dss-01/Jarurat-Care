@@ -60,7 +60,7 @@ export default function ValidatedField({
             required={required}
             rows={rows}
             placeholder={placeholder}
-            className={`${baseClass} resize-none`}
+            className={`${baseClass} resize-y min-h-[80px]`}
           />
         ) : (
           <input
